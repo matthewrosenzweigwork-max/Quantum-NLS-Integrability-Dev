@@ -4,7 +4,20 @@ Nataša Pavlović, Matthew Rosenzweig, and Gigliola Staffilani
 
 A Lean 4 formalization of the principal quantum-to-classical correspondence results for periodic defocusing cubic nonlinear Schrödinger dynamics, including a global canonical construction and its six-part correspondence theorem. The scope is the principal dependency set, not the entire mathematical report, *Quantum origins of periodic cubic NLS integrability: A comprehensive technical report* (10 November 2026).
 
-Start with [the main theorem](QuantumNLS/MainTheoremR03.lean), `QuantumNLS.MainTheoremR03.thm_main`. For positive spatial period and positive coupling, it uses one sequence of occupation gauges and one active schedule, chosen before the profiles and test parameters, for the six clauses and evolved-state coherence. The precise hypotheses, tests and limiting statements are those in Lean. In particular, the statement does not separately establish nontriviality of the limiting generator.
+Start with [the main theorem](QuantumNLS/MainTheoremR03.lean), `QuantumNLS.MainTheoremR03.thm_main`. For positive spatial period and coupling, one choice of phase conventions for the quantum occupation states and one schedule of active modes work across the six clauses. Both are chosen before the profiles and test parameters. The dynamical clauses use a common evolved quantum state. The precise hypotheses, tests and limiting statements are those in Lean. In particular, the statement does not separately establish nontriviality of the limiting generator.
+
+## Reading the correspondence theorem
+
+The [headline Lean declaration](QuantumNLS/MainTheoremR03.lean) brings the following results together.
+
+| Part | Result | Lean statement |
+| --- | --- | --- |
+| (i) | Limits of the quantum charges and convergence of weighted occupation observables to the classical actions. | [Charges and actions](QuantumNLS/MainTheoremR02.lean) |
+| (ii) | Uniform limits of static symbols on the specified profile classes, including phase observables where both actions have a positive lower bound. | [Static correspondence](QuantumNLS/MainTheoremR02.lean) |
+| (iii) | Limits of evolved observables, including ordered products and count functions, and a scaled-commutator limit on the specified class. | [Dynamical correspondence](QuantumNLS/MainTheoremR03Count.lean) |
+| (iv) | Limits of physical reduced marginals and, under the energy preparation hypotheses, the all-order energy comparison. | [Physical marginals and energy](QuantumNLS/MainTheoremR01Physical.lean) |
+| (v) | Projective reconstruction from the positive trace-one matrix of quantum expectations, with the stated common-phase characterization. | [Reconstruction](QuantumNLS/MainTheoremR02.lean) |
+| (vi) | Convergence in probability of the charge differences for fixed positive-action donor and receiver modes, jointly for finite families. | [Charge differences](QuantumNLS/MainTheoremR01.lean) |
 
 ## Build
 

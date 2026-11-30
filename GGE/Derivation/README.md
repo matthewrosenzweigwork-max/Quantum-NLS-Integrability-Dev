@@ -1,8 +1,14 @@
-# Fixed-period derivation
+# Birkhoff coordinates and the periodic NLS flow
 
 Nataša Pavlović, Matthew Rosenzweig, and Gigliola Staffilani
 
-A Lean 4 formalization of selected results for the fixed-period nonlinear Schrödinger equation and its generalized Gibbs ensembles. The release includes three results for the Birkhoff coordinates and the flow: [Birkhoff conjugacy](LiebLiniger/FixedPeriod/Atomic/ALLS/TransCFinalMain.lean), [persistence in nonnegative Sobolev regularity](LiebLiniger/FixedPeriod/Atomic/ALLS/TransCFinalAP.lean), and [invariance of the actions](LiebLiniger/FixedPeriod/Atomic/ALLS/TransCFinalAP.lean). The Lean declarations specify the hypotheses and conclusions.
+This project describes the periodic defocusing cubic nonlinear Schrödinger flow in Birkhoff coordinates. In these coordinates each complex mode rotates at a frequency determined by the actions.
+
+## Main results in Lean
+
+- [Global conjugacy on periodic $L^2$](LiebLiniger/FixedPeriod/Atomic/ALLS/TransCFinalMain.lean), `allS_birkhoff_conjugacy`: the result gives scalar frequencies continuous on the cone of summable nonnegative actions and an exact rotation formula for each mode, for every time.
+- [Sobolev persistence and continuity](LiebLiniger/FixedPeriod/Atomic/ALLS/TransCFinalAP.lean), `allS_flow_persistence`: for every $s\geq 0$, the flow preserves $H^s$ and is jointly continuous in time and initial data in the corresponding Fourier-coordinate topology.
+- [Conservation of the actions](LiebLiniger/FixedPeriod/Atomic/ALLS/TransCFinalAP.lean), `allS_action_invariant`: each Birkhoff mode has constant modulus along the $L^2$ flow.
 
 ## Build
 

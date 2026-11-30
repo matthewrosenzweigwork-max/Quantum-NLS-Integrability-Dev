@@ -6,11 +6,13 @@ This Lean 4 development accompanies the fixed-period construction of generalized
 
 The reference is the 55-page fixed-period v2 manuscript, *Periodic NLS generalized Gibbs ensembles: fixed-period construction and the full-energy Fourier limit*. The manuscript is separate from this code export.
 
-## Entry points
+## Selected results in Lean
 
-- [Finite-gap symplectic volume](NlsGge/ThirdConsultation/PDE/E01SymplecticVolume.lean): E01_finiteGap_symplectic_volume.
-- [Trace formula through the fourth charge](NlsGge/Spectral/ActualTraceFormulaQ024E02_38.lean): actualTraceFormula_Q4_complex_E02_38.
-- [Conditional lattice moment estimate](NlsGge/Hierarchy/ALTiltMeasure38.lean): alTilt_H2_moment_conditional38, with its explicit premises.
+- [Symplectic volume in finite-gap coordinates](NlsGge/ThirdConsultation/PDE/E01SymplecticVolume.lean), `E01_finiteGap_symplectic_volume`: a formula for the volume on a finite set of Birkhoff modes.
+- [Trace formulas for charges 0, 2 and 4](NlsGge/Spectral/ActualTraceFormulaQ024E02_38.lean): the identities relating the conserved quantities to spectral data on the regularity domains specified in the declarations.
+- [A lattice moment estimate](NlsGge/Hierarchy/ALTiltMeasure38.lean), `alTilt_H2_moment_conditional38`: a bound for the tilted Ablowitz–Ladik law, conditional on the lattice hypotheses in the statement.
+
+To see the full library entry point, open [`NlsGge.lean`](NlsGge.lean).
 
 ## Build
 

@@ -1,8 +1,15 @@
-# Infinite-volume NLS formalization
+# From periodic Gibbs ensembles to infinite-volume NLS
 
-This Lean development collects results from the infinite-volume NLS specification, including signed Gibbs constructions, moment estimates, flow and invariance, and periodic identification. The entry point is [CP7.lean](CP7.lean); its declarations retain the hypotheses of the certified statements.
+This Lean development studies what happens to periodic equilibrium laws for the defocusing cubic nonlinear Schrödinger equation as the spatial period tends to infinity. It includes results for admissible signed charge weights, uniform moment estimates, and the dynamics associated with the limiting law.
 
-The scope is the 152-node CP7 specification closure. It does not include certification of the separate aggregate theorem for the original fixed-period manuscript. See [verification](docs/VERIFICATION.md) and [errata and deviations](docs/ERRATA-AND-DEVIATIONS.md).
+## Main results in Lean
+
+- [Weighted weak convergence of equilibrium laws](NlsGge/Final/Thermo/ST03.lean), `canonical_weighted_weak_convergence`: under the convex reference and cutoff hypotheses, the periodic laws converge in the specified weighted local spaces.
+- [Local convergence in total variation](NlsGge/Final/Thermo/ST04.lean), `canonical_local_tv_convergence`: on each bounded open interval the convergence also holds for the law augmented by the derivatives at both endpoints.
+- [Flow and invariance on the line](NlsGge/Final/NS/NS04.lean), `flow_group_and_canonical_invariant_at_canonicalStaticLaw`: the measurable flow on the specified canonical domain has the group property and preserves the canonical static law.
+- [Convergence of periodic path laws](NlsGge/Final/NS/M7Exports.lean), `periodicPathLaw_tendsto_at_canonicalStaticLaw`: for the periodic canonical laws in the statement, expectations of bounded continuous functions on path space converge to those for the canonical law evolved on the line.
+
+The entry module is [`CP7.lean`](CP7.lean). The release covers the 152 results in the dependency closure of the infinite-volume specification. The separate aggregate theorem of the fixed-period manuscript is outside this scope. See the [verification record](docs/VERIFICATION.md) for the exact target list and checks.
 
 ## Build and audit
 
