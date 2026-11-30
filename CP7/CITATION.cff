@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it using the following metadata."
+title: "Infinite-volume NLS formalization"
+type: software
+authors:
+  - given-names: "Nataša"
+    family-names: "Pavlović"
+  - given-names: "Matthew"
+    family-names: "Rosenzweig"
+  - given-names: "Gigliola"
+    family-names: "Staffilani"
+license: Apache-2.0
+repository-code: "https://github.com/matthewrosenzweigwork-max/Quantum-NLS-Integrability-Dev/tree/main/CP7"
