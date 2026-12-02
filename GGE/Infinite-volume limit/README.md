@@ -2,6 +2,8 @@
 
 This Lean development studies what happens to periodic equilibrium laws for the defocusing cubic nonlinear Schrödinger equation as the spatial period tends to infinity. It includes results for admissible signed charge weights, uniform moment estimates, and the dynamics associated with the limiting law.
 
+The [working-draft manuscript](Manuscript/thermodynamic-limit.pdf) gives the natural-language proofs and explains how the static limit, local total variation, and the path-law limit fit together. The [verification record](docs/VERIFICATION.md) applies to the Lean statements, not to the manuscript prose.
+
 ## Main results in Lean
 
 - [Weighted weak convergence of equilibrium laws](NlsGge/Final/Thermo/ST03.lean), `canonical_weighted_weak_convergence`: under the convex reference and cutoff hypotheses, the periodic laws converge in the specified weighted local spaces.

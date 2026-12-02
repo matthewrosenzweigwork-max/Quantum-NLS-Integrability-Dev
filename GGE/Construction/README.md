@@ -4,7 +4,7 @@ Nataša Pavlović, Matthew Rosenzweig, and Gigliola Staffilani
 
 This Lean 4 development accompanies the fixed-period construction of generalized Gibbs ensembles for the one-dimensional defocusing cubic nonlinear Schrödinger equation. It contains formal results on the finite-gap construction, Fourier approximation, and supporting spectral and measure-theoretic estimates. Check the precise hypotheses of each Lean declaration before applying it.
 
-The reference is the 55-page fixed-period v2 manuscript, *Periodic NLS generalized Gibbs ensembles: fixed-period construction and the full-energy Fourier limit*. The manuscript is separate from this code export.
+The reference is the 55-page fixed-period v2 manuscript, *Periodic NLS generalized Gibbs ensembles: fixed-period construction and the full-energy Fourier limit*. See the [working-draft manuscript](Manuscript/classical-gge-construction.pdf) for the construction and its proofs. The public code covers the retained subset described below.
 
 ## Selected results in Lean
 
@@ -33,7 +33,7 @@ The spatial period is one. The all-charge lattice continuum limit and the thermo
 
 This development covers a retained set of statements, not a formalization of the entire manuscript. The source revision underlying this release passed a fresh project build, exact-type and transitive-axiom audits, and independent Comparator checks on selected roots of the full development snapshot. The historical Comparator command and its full root list are not part of this export. The release tree passed an isolated build of all 3,828 Lean modules. A targeted check against the pinned Lean revision matched the theorem types and transitive axioms for all 268 declarations cited in the 62 release records. This was not a new Comparator run or independent kernel replay.
 
-The original Lean code is licensed under [Apache License 2.0](LICENSE). This license does not cover the separately maintained manuscript. See [Third-party code](docs/THIRD-PARTY.md) for credits and license notices.
+The original Lean code is licensed under [Apache License 2.0](LICENSE). This license applies to code, not to the manuscript PDF. See [Third-party code](docs/THIRD-PARTY.md) for credits and license notices.
 
 ## Errata and deviations
 

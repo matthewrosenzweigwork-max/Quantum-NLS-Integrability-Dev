@@ -6,7 +6,7 @@ No verified erratum in an external source used by this release was identified in
 
 ## Scope of the Lean statements
 
-The fixed-period manuscript is not part of this release. The notes below describe what the exported Lean statements assert; they are not corrections to the manuscript or to the cited literature.
+The [working-draft manuscript](../Manuscript/classical-gge-construction.pdf) is a separate companion to the Lean release. The notes below describe what the exported Lean statements assert; they are not corrections to the manuscript or to the cited literature.
 
 - The spectral arguments use the reflection and doubled-interval conventions of the fixed-period source. The certified spectral comparison is a determinant comparison; there is no additional Pfaffian identity in the release.
 - The release does not identify the canonical Schur coordinates with Birkhoff coordinates.

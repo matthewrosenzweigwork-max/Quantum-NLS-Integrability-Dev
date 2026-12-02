@@ -6,6 +6,8 @@ A Lean 4 formalization of the principal quantum-to-classical correspondence resu
 
 Start with [the main theorem](QuantumNLS/MainTheoremR03.lean), `QuantumNLS.MainTheoremR03.thm_main`. For positive spatial period and coupling, one choice of phase conventions for the quantum occupation states and one schedule of active modes work across the six clauses. Both are chosen before the profiles and test parameters. The dynamical clauses use a common evolved quantum state. The precise hypotheses, tests and limiting statements are those in Lean. In particular, the statement does not separately establish nontriviality of the limiting generator.
 
+The [working-draft manuscript](Manuscript/quantum-origins.pdf) presents the quantum-to-classical correspondence in natural language. Its prepared-state limits are distinct from taking a semiclassical limit of the entire quantum Gibbs ensemble.
+
 ## Reading the correspondence theorem
 
 The [headline Lean declaration](QuantumNLS/MainTheoremR03.lean) brings the following results together.
@@ -36,4 +38,4 @@ The portable project builds all 2,927 project modules with Lean 4.34.1. The rele
 
 ## License
 
-The original Lean code is available under the [Apache License, Version 2.0](LICENSE). Mathlib and its dependencies are pinned separately and retain their respective licenses and attribution. The source manuscript is not included.
+The original Lean code is available under the [Apache License, Version 2.0](LICENSE). Mathlib and its dependencies are pinned separately and retain their respective licenses and attribution. The code license does not cover the manuscript PDF.

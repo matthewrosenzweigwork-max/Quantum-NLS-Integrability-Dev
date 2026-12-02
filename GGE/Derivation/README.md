@@ -4,6 +4,13 @@ Nataša Pavlović, Matthew Rosenzweig, and Gigliola Staffilani
 
 This project describes the periodic defocusing cubic nonlinear Schrödinger flow in Birkhoff coordinates. In these coordinates each complex mode rotates at a frequency determined by the actions.
 
+## Manuscripts
+
+- [Birkhoff Coordinates and the Flow of the Defocusing Cubic NLS on the Torus](Manuscript/birkhoff-coordinates.pdf) accompanies the classical flow results below.
+- [The Classical Limit of the Lieb–Liniger Generalized Gibbs Ensemble at Fixed Period](Manuscript/fixed-period-quantum-gge-limit.pdf) treats a different question: the limit of quantum Gibbs states at fixed positive period. The theorem comparing those states with the classical ensemble is **not included in this public Lean export**.
+
+Both PDFs are working drafts. See the [repository release notes](../../RELEASE_NOTES.md) for the distinction between Lean checks and prose review.
+
 ## Main results in Lean
 
 - [Global conjugacy on periodic $L^2$](LiebLiniger/FixedPeriod/Atomic/ALLS/TransCFinalMain.lean), `allS_birkhoff_conjugacy`: the result gives scalar frequencies continuous on the cone of summable nonnegative actions and an exact rotation formula for each mode, for every time.
@@ -28,4 +35,4 @@ See [Errata and deviations](docs/ERRATA-AND-DEVIATIONS.md) and the [scope notes]
 
 ## License
 
-The original Lean code is available under [Apache-2.0](LICENSE). See [third-party attributions](THIRD_PARTY_NOTICES.md) for adapted material and the accompanying notices. No manuscript or private verification records are included.
+The original Lean code is available under [Apache-2.0](LICENSE). See [third-party attributions](THIRD_PARTY_NOTICES.md) for adapted material and the accompanying notices. The license applies to the code, not to the manuscript PDFs. Private verification records are not included.
