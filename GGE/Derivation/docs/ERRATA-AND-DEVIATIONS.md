@@ -6,4 +6,4 @@ The scoped release review did not identify a verified erratum in an external sou
 
 ## Scope
 
-There is no accompanying manuscript in this release. [Scope of the formalization](SCOPE.md) lists the results, assumptions, and exclusions that matter when using the Lean declarations. Those limits are not corrections to the cited literature.
+The [working-draft manuscripts](../README.md#manuscripts) are companion texts. [Scope of the formalization](SCOPE.md) lists the results, assumptions, and exclusions that matter when using the Lean declarations. Those limits are not corrections to the cited literature.
