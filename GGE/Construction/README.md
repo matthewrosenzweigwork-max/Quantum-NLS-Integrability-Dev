@@ -2,11 +2,13 @@
 
 Nataša Pavlović, Matthew Rosenzweig, and Gigliola Staffilani
 
-This Lean 4 development accompanies the fixed-period construction of generalized Gibbs ensembles for the one-dimensional defocusing cubic nonlinear Schrödinger equation. It contains formal results on the finite-gap construction, Fourier approximation, and supporting spectral and measure-theoretic estimates. Check the precise hypotheses of each Lean declaration before applying it.
+The [main construction theorem](NlsGge/ThirdConsultation/Main/PeriodicInfiniteChargeGGE.lean#L36) constructs a probability law on the unit torus from the full even-charge energy. The coefficients have the form `cⱼ/(j!)⁴`, with `cⱼ` bounded above and bounded away from zero. Almost every sample is smooth, and all nonnegative moments of each Sobolev norm and each individual charge are finite. Both the limiting law and every finite-gap law are invariant under the defocusing cubic NLS flow.
 
-The reference is the 55-page fixed-period v2 manuscript, *Periodic NLS generalized Gibbs ensembles: fixed-period construction and the full-energy Fourier limit*. See the [working-draft manuscript](Manuscript/classical-gge-construction.pdf) for the construction and its proofs. The public code covers the retained subset described below.
+Along any increasing exhaustion of the Birkhoff modes, the finite-gap laws converge weakly in the stated Sobolev spaces. Their normalized densities, lifted to a common Gaussian space, converge in $L^1$.
 
-## Selected results in Lean
+The [working-draft manuscript](Manuscript/classical-gge-construction.pdf) presents the construction and its proofs.
+
+## Supporting results in Lean
 
 - [Symplectic volume in finite-gap coordinates](NlsGge/ThirdConsultation/PDE/E01SymplecticVolume.lean), `E01_finiteGap_symplectic_volume`: a formula for the volume on a finite set of Birkhoff modes.
 - [Trace formulas for charges 0, 2 and 4](NlsGge/Spectral/ActualTraceFormulaQ024E02_38.lean): the identities relating the conserved quantities to spectral data on the regularity domains specified in the declarations.
